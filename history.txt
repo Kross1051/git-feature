@@ -1,0 +1,78 @@
+    1  [200~cat ~/.ssh/id_ed25519.pub~
+    2  ssh -T git@github.com
+    3  git remote add origin git@github.com:Kross1051/my-project.git
+    4  [200~ssh ec2-user@linux.itcareerhub.de~
+    5  cd ~/Desktop
+    6  ls
+    7  cd /OneDrive
+    8  cd Onedrive
+    9  ls
+   10  cd Desktop
+   11  mkdir git_intro
+   12  cd git_intro
+   13  pwd
+   14  git init
+   15  ls
+   16  git add .
+   17  git status
+   18  git commit -m "Added photo"
+   19  git branch -M main
+   20  git remote add origin https://github.com/Kross1051/git_intro.git
+   21  git push -u origin main
+   22  history > history.txt
+   23  cat history.txt
+   24  cd ~/OneDrive/Desktop
+   25  mkdir git_branch
+   26  cd git_branch
+   27  git init
+   28  git checkout -b gitignore
+   29  git branch
+   30  touch .gitignore
+   31  echo "*.log" > .gitignore
+   32  echo "node_modules/" >> .gitignore
+   33  echo ".DS_Store" >> .gitignore
+   34  cat .gitignore
+   35  git add .gitignore
+   36  git status
+   37  git commit -m "Added gitignore"
+   38  git remote add origin https://github.com/Kross1051/git-branch.git
+   39  git remote -v
+   40  git push -u origin gitignore
+   41  history > history_git_branch.txt
+   42  cat history_git_branch.txt
+   43  ls
+   44  cd ~/OneDrive/Desktop
+   45  git clone http://github.com/Kross1051/git-feature.git
+   46  cd git-feature
+   47  pwd
+   48  ls -la
+   49  git remote -v
+   50  touch .gitclone
+   51  echo "*.log" > .gitignore
+   52  echo "node_modules/" >> .gitignore
+   53  echo "#Git Feature Homework" > README.md
+   54  cat .gitignore
+   55  cat README.md
+   56  git add .
+   57  git commit -m "initial commit"
+   58  git push -u origin main
+   59  git checkout -b feature
+   60  git branch
+   61  echo "Added feature branch work" >> README.md
+   62  echo "*.tmp" >> .gitignore
+   63  cat REAMDE.md
+   64  cat README.md
+   65  cat .gitignore
+   66  git add .
+   67  git status
+   68  git commit -m "feature changes"
+   69  git push -u origin feature
+   70  git branch
+   71  git commit  --amend -m "feature changes ammend"
+   72  git push --force
+   73  git log --online -2
+   74  git log --oneline -2
+   75  git checkout main
+   76  git merge feature
+   77  git push
+   78  history > history.txt
